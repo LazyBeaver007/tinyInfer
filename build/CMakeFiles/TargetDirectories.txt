@@ -1,0 +1,3 @@
+D:/TinyInfer/build/CMakeFiles/tinyinfer.dir
+D:/TinyInfer/build/CMakeFiles/edit_cache.dir
+D:/TinyInfer/build/CMakeFiles/rebuild_cache.dir
