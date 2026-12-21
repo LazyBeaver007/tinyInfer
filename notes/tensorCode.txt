@@ -1,0 +1,20 @@
+Tensor Design V1
+
+Property                 Implementatieon
+
+Data type               FP32
+Storage                 contiguous memory 
+Mem ownership           std::vector
+Layout                  Row Major
+Dim                     Arb rank
+Indexing                Stride Based
+Memory Alloc            CPU head 
+
+
+Tensor store numerical data and maintain metadata
+ex:
+shape_
+stride_
+data_ 
+
+
