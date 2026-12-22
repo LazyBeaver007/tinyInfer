@@ -1,6 +1,8 @@
 # ninja log v7
 64	1815	8188752635476729	CMakeFiles/tinyinfer.dir/src/neuron.cpp.obj	6f3bd55ccc085324
-44	2181	8188752635260859	CMakeFiles/tinyinfer.dir/src/main.cpp.obj	81018234ffbf8e78
-2181	2527	8188752656622654	tinyinfer.exe	686c98f8023645f4
 56	801	8188754997803240	CMakeFiles/tinyinfer.dir/src/main.cpp.obj	81018234ffbf8e78
 802	1071	8188755005244752	tinyinfer.exe	686c98f8023645f4
+77	4411	8196671110454284	CMakeFiles/tinyinfer.dir/src/main.cpp.obj	81018234ffbf8e78
+50	839	8196684477741645	CMakeFiles/tinyinfer.dir/src/tensor.cpp.obj	d0aa8aaddee586dc
+40	888	8196684477642665	CMakeFiles/tinyinfer.dir/src/main.cpp.obj	81018234ffbf8e78
+888	1704	8196684486127432	tinyinfer.exe	9b4c5fec32b846ca

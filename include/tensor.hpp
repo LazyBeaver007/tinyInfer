@@ -25,7 +25,8 @@ namespace tinyinfer
             const std::vector<std::size_t>& strides() const;
 
 
-            float& at(const std::vector<std::size_t>& indices) const;
+            const float& at(const std::vector<std::size_t>& indices) const;
+            float& at(const std::vector<std::size_t>& indices);
 
             float* data();
 
